@@ -1,0 +1,2585 @@
+{
+ "champion": "Man City 2016-17",
+ "rounds": [
+  {
+   "alive_before": 320,
+   "ties": 64,
+   "byes": 192,
+   "results": [
+    {
+     "a": "Arsenal 2022-23",
+     "b": "Southampton 2019-20",
+     "w": "Arsenal 2022-23",
+     "p_a": 0.706
+    },
+    {
+     "a": "Man United 2016-17",
+     "b": "Stoke 2010-11",
+     "w": "Stoke 2010-11",
+     "p_a": 0.722
+    },
+    {
+     "a": "Arsenal 2010-11",
+     "b": "Man City 2015-16",
+     "w": "Man City 2015-16",
+     "p_a": 0.442
+    },
+    {
+     "a": "Southampton 2018-19",
+     "b": "Crystal Palace 2013-14",
+     "w": "Crystal Palace 2013-14",
+     "p_a": 0.464
+    },
+    {
+     "a": "Man United 2020-21",
+     "b": "Man United 2015-16",
+     "w": "Man United 2020-21",
+     "p_a": 0.588
+    },
+    {
+     "a": "Burnley 2018-19",
+     "b": "Brighton 2025-26",
+     "w": "Burnley 2018-19",
+     "p_a": 0.367
+    },
+    {
+     "a": "Arsenal 2015-16",
+     "b": "Tottenham 2012-13",
+     "w": "Tottenham 2012-13",
+     "p_a": 0.524
+    },
+    {
+     "a": "Chelsea 2010-11",
+     "b": "West Brom 2013-14",
+     "w": "Chelsea 2010-11",
+     "p_a": 0.75
+    },
+    {
+     "a": "Man United 2012-13",
+     "b": "Aston Villa 2010-11",
+     "w": "Man United 2012-13",
+     "p_a": 0.792
+    },
+    {
+     "a": "Arsenal 2020-21",
+     "b": "Stoke 2013-14",
+     "w": "Arsenal 2020-21",
+     "p_a": 0.651
+    },
+    {
+     "a": "Brentford 2022-23",
+     "b": "Man United 2024-25",
+     "w": "Brentford 2022-23",
+     "p_a": 0.652
+    },
+    {
+     "a": "Chelsea 2022-23",
+     "b": "Everton 2014-15",
+     "w": "Everton 2014-15",
+     "p_a": 0.465
+    },
+    {
+     "a": "Sheffield Utd 2023-24",
+     "b": "Burnley 2014-15",
+     "w": "Burnley 2014-15",
+     "p_a": 0.333
+    },
+    {
+     "a": "Newcastle 2025-26",
+     "b": "Swansea 2015-16",
+     "w": "Newcastle 2025-26",
+     "p_a": 0.541
+    },
+    {
+     "a": "Brighton 2021-22",
+     "b": "Burnley 2017-18",
+     "w": "Brighton 2021-22",
+     "p_a": 0.54
+    },
+    {
+     "a": "West Ham 2025-26",
+     "b": "Sunderland AFC 2012-13",
+     "w": "West Ham 2025-26",
+     "p_a": 0.545
+    },
+    {
+     "a": "Everton 2018-19",
+     "b": "West Brom 2014-15",
+     "w": "West Brom 2014-15",
+     "p_a": 0.621
+    },
+    {
+     "a": "Chelsea 2023-24",
+     "b": "Everton 2023-24",
+     "w": "Chelsea 2023-24",
+     "p_a": 0.646
+    },
+    {
+     "a": "Wolves 2020-21",
+     "b": "Man City 2017-18",
+     "w": "Man City 2017-18",
+     "p_a": 0.132
+    },
+    {
+     "a": "Swansea 2014-15",
+     "b": "Aston Villa 2015-16",
+     "w": "Swansea 2014-15",
+     "p_a": 0.77
+    },
+    {
+     "a": "Liverpool 2025-26",
+     "b": "Man United 2022-23",
+     "w": "Liverpool 2025-26",
+     "p_a": 0.469
+    },
+    {
+     "a": "Southampton 2014-15",
+     "b": "Newcastle 2011-12",
+     "w": "Southampton 2014-15",
+     "p_a": 0.489
+    },
+    {
+     "a": "Hull 2013-14",
+     "b": "Nott'm Forest 2022-23",
+     "w": "Nott'm Forest 2022-23",
+     "p_a": 0.451
+    },
+    {
+     "a": "Leicester 2017-18",
+     "b": "Fulham 2013-14",
+     "w": "Fulham 2013-14",
+     "p_a": 0.675
+    },
+    {
+     "a": "Arsenal 2025-26",
+     "b": "Liverpool 2012-13",
+     "w": "Arsenal 2025-26",
+     "p_a": 0.699
+    },
+    {
+     "a": "West Ham 2013-14",
+     "b": "Aston Villa 2012-13",
+     "w": "Aston Villa 2012-13",
+     "p_a": 0.505
+    },
+    {
+     "a": "Chelsea 2017-18",
+     "b": "Brighton 2020-21",
+     "w": "Chelsea 2017-18",
+     "p_a": 0.702
+    },
+    {
+     "a": "Wolves 2021-22",
+     "b": "Bournemouth 2025-26",
+     "w": "Wolves 2021-22",
+     "p_a": 0.338
+    },
+    {
+     "a": "Cardiff 2018-19",
+     "b": "Chelsea 2019-20",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.246
+    },
+    {
+     "a": "Tottenham 2019-20",
+     "b": "Aston Villa 2022-23",
+     "w": "Aston Villa 2022-23",
+     "p_a": 0.524
+    },
+    {
+     "a": "Chelsea 2024-25",
+     "b": "Newcastle 2021-22",
+     "w": "Chelsea 2024-25",
+     "p_a": 0.63
+    },
+    {
+     "a": "Burnley 2021-22",
+     "b": "Burnley 2023-24",
+     "w": "Burnley 2023-24",
+     "p_a": 0.587
+    },
+    {
+     "a": "Newcastle 2020-21",
+     "b": "Liverpool 2015-16",
+     "w": "Liverpool 2015-16",
+     "p_a": 0.357
+    },
+    {
+     "a": "Leicester 2021-22",
+     "b": "Aston Villa 2011-12",
+     "w": "Leicester 2021-22",
+     "p_a": 0.652
+    },
+    {
+     "a": "Norwich 2012-13",
+     "b": "Everton 2022-23",
+     "w": "Everton 2022-23",
+     "p_a": 0.538
+    },
+    {
+     "a": "Brighton 2023-24",
+     "b": "Southampton 2024-25",
+     "w": "Brighton 2023-24",
+     "p_a": 0.781
+    },
+    {
+     "a": "West Brom 2017-18",
+     "b": "Southampton 2020-21",
+     "w": "Southampton 2020-21",
+     "p_a": 0.451
+    },
+    {
+     "a": "West Ham 2024-25",
+     "b": "Man United 2010-11",
+     "w": "Man United 2010-11",
+     "p_a": 0.269
+    },
+    {
+     "a": "Brighton 2017-18",
+     "b": "West Brom 2015-16",
+     "w": "West Brom 2015-16",
+     "p_a": 0.488
+    },
+    {
+     "a": "Watford 2018-19",
+     "b": "Bolton Wanderers 2010-11",
+     "w": "Watford 2018-19",
+     "p_a": 0.518
+    },
+    {
+     "a": "Man United 2019-20",
+     "b": "West Ham 2015-16",
+     "w": "West Ham 2015-16",
+     "p_a": 0.625
+    },
+    {
+     "a": "Crystal Palace 2022-23",
+     "b": "Hull 2014-15",
+     "w": "Crystal Palace 2022-23",
+     "p_a": 0.619
+    },
+    {
+     "a": "Arsenal 2021-22",
+     "b": "Fulham 2020-21",
+     "w": "Arsenal 2021-22",
+     "p_a": 0.795
+    },
+    {
+     "a": "Wolves 2010-11",
+     "b": "Tottenham 2011-12",
+     "w": "Tottenham 2011-12",
+     "p_a": 0.286
+    },
+    {
+     "a": "Crystal Palace 2024-25",
+     "b": "Tottenham 2025-26",
+     "w": "Crystal Palace 2024-25",
+     "p_a": 0.669
+    },
+    {
+     "a": "Liverpool 2019-20",
+     "b": "Leeds 2020-21",
+     "w": "Leeds 2020-21",
+     "p_a": 0.786
+    },
+    {
+     "a": "Everton 2011-12",
+     "b": "Tottenham 2015-16",
+     "w": "Tottenham 2015-16",
+     "p_a": 0.415
+    },
+    {
+     "a": "Arsenal 2016-17",
+     "b": "QPR 2011-12",
+     "w": "Arsenal 2016-17",
+     "p_a": 0.8
+    },
+    {
+     "a": "Fulham 2023-24",
+     "b": "QPR 2012-13",
+     "w": "QPR 2012-13",
+     "p_a": 0.696
+    },
+    {
+     "a": "Liverpool 2018-19",
+     "b": "Newcastle 2018-19",
+     "w": "Liverpool 2018-19",
+     "p_a": 0.842
+    },
+    {
+     "a": "Brighton 2022-23",
+     "b": "Bournemouth 2017-18",
+     "w": "Brighton 2022-23",
+     "p_a": 0.64
+    },
+    {
+     "a": "Chelsea 2020-21",
+     "b": "Norwich 2021-22",
+     "w": "Chelsea 2020-21",
+     "p_a": 0.856
+    },
+    {
+     "a": "Brentford 2023-24",
+     "b": "Wigan 2011-12",
+     "w": "Wigan 2011-12",
+     "p_a": 0.511
+    },
+    {
+     "a": "Man United 2014-15",
+     "b": "Wolves 2023-24",
+     "w": "Man United 2014-15",
+     "p_a": 0.746
+    },
+    {
+     "a": "West Brom 2020-21",
+     "b": "Chelsea 2012-13",
+     "w": "Chelsea 2012-13",
+     "p_a": 0.169
+    },
+    {
+     "a": "Newcastle 2014-15",
+     "b": "Newcastle 2013-14",
+     "w": "Newcastle 2014-15",
+     "p_a": 0.463
+    },
+    {
+     "a": "West Brom 2016-17",
+     "b": "Man United 2021-22",
+     "w": "Man United 2021-22",
+     "p_a": 0.347
+    },
+    {
+     "a": "West Ham 2016-17",
+     "b": "QPR 2014-15",
+     "w": "QPR 2014-15",
+     "p_a": 0.653
+    },
+    {
+     "a": "Everton 2021-22",
+     "b": "Fulham 2024-25",
+     "w": "Fulham 2024-25",
+     "p_a": 0.397
+    },
+    {
+     "a": "Reading 2012-13",
+     "b": "Chelsea 2021-22",
+     "w": "Chelsea 2021-22",
+     "p_a": 0.166
+    },
+    {
+     "a": "West Brom 2012-13",
+     "b": "Wolves 2024-25",
+     "w": "West Brom 2012-13",
+     "p_a": 0.498
+    },
+    {
+     "a": "Liverpool 2011-12",
+     "b": "Newcastle 2023-24",
+     "w": "Liverpool 2011-12",
+     "p_a": 0.402
+    },
+    {
+     "a": "Chelsea 2018-19",
+     "b": "Leeds 2021-22",
+     "w": "Chelsea 2018-19",
+     "p_a": 0.734
+    },
+    {
+     "a": "West Ham 2021-22",
+     "b": "Southampton 2022-23",
+     "w": "Southampton 2022-23",
+     "p_a": 0.753
+    }
+   ],
+   "survivors": [
+    "Arsenal 2022-23",
+    "Stoke 2010-11",
+    "Man City 2015-16",
+    "Crystal Palace 2013-14",
+    "Man United 2020-21",
+    "Burnley 2018-19",
+    "Tottenham 2012-13",
+    "Chelsea 2010-11",
+    "Man United 2012-13",
+    "Arsenal 2020-21",
+    "Brentford 2022-23",
+    "Everton 2014-15",
+    "Burnley 2014-15",
+    "Newcastle 2025-26",
+    "Brighton 2021-22",
+    "West Ham 2025-26",
+    "West Brom 2014-15",
+    "Chelsea 2023-24",
+    "Man City 2017-18",
+    "Swansea 2014-15",
+    "Liverpool 2025-26",
+    "Southampton 2014-15",
+    "Nott'm Forest 2022-23",
+    "Fulham 2013-14",
+    "Arsenal 2025-26",
+    "Aston Villa 2012-13",
+    "Chelsea 2017-18",
+    "Wolves 2021-22",
+    "Chelsea 2019-20",
+    "Aston Villa 2022-23",
+    "Chelsea 2024-25",
+    "Burnley 2023-24",
+    "Liverpool 2015-16",
+    "Leicester 2021-22",
+    "Everton 2022-23",
+    "Brighton 2023-24",
+    "Southampton 2020-21",
+    "Man United 2010-11",
+    "West Brom 2015-16",
+    "Watford 2018-19",
+    "West Ham 2015-16",
+    "Crystal Palace 2022-23",
+    "Arsenal 2021-22",
+    "Tottenham 2011-12",
+    "Crystal Palace 2024-25",
+    "Leeds 2020-21",
+    "Tottenham 2015-16",
+    "Arsenal 2016-17",
+    "QPR 2012-13",
+    "Liverpool 2018-19",
+    "Brighton 2022-23",
+    "Chelsea 2020-21",
+    "Wigan 2011-12",
+    "Man United 2014-15",
+    "Chelsea 2012-13",
+    "Newcastle 2014-15",
+    "Man United 2021-22",
+    "QPR 2014-15",
+    "Fulham 2024-25",
+    "Chelsea 2021-22",
+    "West Brom 2012-13",
+    "Liverpool 2011-12",
+    "Chelsea 2018-19",
+    "Southampton 2022-23",
+    "Man City 2016-17",
+    "Everton 2010-11",
+    "Tottenham 2013-14",
+    "Man City 2022-23",
+    "Tottenham 2024-25",
+    "Crystal Palace 2025-26",
+    "Hull 2016-17",
+    "Sunderland AFC 2014-15",
+    "Southampton 2021-22",
+    "Wigan 2012-13",
+    "West Ham 2020-21",
+    "Man City 2024-25",
+    "Chelsea 2015-16",
+    "Huddersfield 2017-18",
+    "Leicester 2015-16",
+    "Luton 2023-24",
+    "Liverpool 2022-23",
+    "Leicester 2018-19",
+    "Brighton 2024-25",
+    "Norwich 2011-12",
+    "Liverpool 2024-25",
+    "Aston Villa 2013-14",
+    "Sunderland AFC 2013-14",
+    "Aston Villa 2020-21",
+    "Birmingham 2010-11",
+    "Chelsea 2025-26",
+    "Newcastle 2015-16",
+    "Swansea 2013-14",
+    "Burnley 2020-21",
+    "Burnley 2019-20",
+    "Bournemouth 2018-19",
+    "Watford 2021-22",
+    "Bournemouth 2019-20",
+    "Bournemouth 2024-25",
+    "Everton 2024-25",
+    "Everton 2013-14",
+    "Everton 2015-16",
+    "Crystal Palace 2014-15",
+    "Nott'm Forest 2024-25",
+    "Norwich 2019-20",
+    "West Brom 2010-11",
+    "Man United 2011-12",
+    "Crystal Palace 2016-17",
+    "Tottenham 2016-17",
+    "Arsenal 2012-13",
+    "Everton 2012-13",
+    "Watford 2019-20",
+    "Liverpool 2016-17",
+    "Tottenham 2022-23",
+    "Leicester 2019-20",
+    "Blackpool 2010-11",
+    "Brentford 2024-25",
+    "Arsenal 2017-18",
+    "Bournemouth 2022-23",
+    "Liverpool 2017-18",
+    "Arsenal 2024-25",
+    "Swansea 2012-13",
+    "Nott'm Forest 2023-24",
+    "Sunderland AFC 2010-11",
+    "Wolves 2011-12",
+    "Tottenham 2018-19",
+    "Man United 2023-24",
+    "Liverpool 2010-11",
+    "Brighton 2018-19",
+    "Bournemouth 2023-24",
+    "Sheffield Utd 2020-21",
+    "Crystal Palace 2017-18",
+    "Crystal Palace 2023-24",
+    "Liverpool 2014-15",
+    "Fulham 2011-12",
+    "Wolves 2019-20",
+    "Liverpool 2013-14",
+    "Newcastle 2010-11",
+    "Man City 2012-13",
+    "Leicester 2022-23",
+    "Fulham 2012-13",
+    "Tottenham 2014-15",
+    "Swansea 2016-17",
+    "Sunderland AFC 2016-17",
+    "Stoke 2017-18",
+    "Tottenham 2017-18",
+    "Norwich 2013-14",
+    "Watford 2017-18",
+    "West Ham 2022-23",
+    "Sheffield Utd 2019-20",
+    "Tottenham 2023-24",
+    "Southampton 2017-18",
+    "Man United 2025-26",
+    "Brentford 2021-22",
+    "Wigan 2010-11",
+    "Southampton 2016-17",
+    "Tottenham 2020-21",
+    "Leicester 2020-21",
+    "Sunderland AFC 2011-12",
+    "West Ham 2012-13",
+    "Tottenham 2021-22",
+    "Brentford 2025-26",
+    "Man City 2014-15",
+    "Liverpool 2023-24",
+    "Bolton Wanderers 2011-12",
+    "Cardiff 2013-14",
+    "Watford 2016-17",
+    "Wolves 2025-26",
+    "Man City 2023-24",
+    "Blackburn 2010-11",
+    "Man City 2011-12",
+    "Chelsea 2013-14",
+    "West Ham 2010-11",
+    "Chelsea 2016-17",
+    "Man United 2017-18",
+    "Crystal Palace 2015-16",
+    "Arsenal 2011-12",
+    "Aston Villa 2014-15",
+    "Burnley 2016-17",
+    "Leicester 2016-17",
+    "Bournemouth 2015-16",
+    "Arsenal 2023-24",
+    "Tottenham 2010-11",
+    "Aston Villa 2023-24",
+    "Wolves 2018-19",
+    "Newcastle 2019-20",
+    "West Ham 2023-24",
+    "Leicester 2024-25",
+    "Stoke 2012-13",
+    "Swansea 2011-12",
+    "Everton 2025-26",
+    "Man City 2018-19",
+    "Huddersfield 2018-19",
+    "Nott'm Forest 2025-26",
+    "Stoke 2015-16",
+    "Crystal Palace 2019-20",
+    "Burnley 2025-26",
+    "Fulham 2022-23",
+    "Ipswich 2024-25",
+    "Liverpool 2020-21",
+    "Sunderland AFC 2015-16",
+    "Southampton 2015-16",
+    "Man City 2021-22",
+    "Stoke 2014-15",
+    "Arsenal 2013-14",
+    "Watford 2015-16",
+    "Fulham 2010-11",
+    "Arsenal 2019-20",
+    "Newcastle 2022-23",
+    "Crystal Palace 2020-21",
+    "Crystal Palace 2021-22",
+    "Man City 2019-20",
+    "Wolves 2022-23",
+    "Aston Villa 2024-25",
+    "Man City 2020-21",
+    "Man United 2013-14",
+    "Blackburn 2011-12",
+    "Leeds 2022-23",
+    "Newcastle 2017-18",
+    "Arsenal 2014-15",
+    "West Brom 2011-12",
+    "Fulham 2018-19",
+    "Aston Villa 2021-22",
+    "West Ham 2017-18",
+    "Middlesbrough 2016-17",
+    "Stoke 2016-17",
+    "Man City 2025-26",
+    "Man City 2010-11",
+    "Aston Villa 2019-20",
+    "Newcastle 2024-25",
+    "Everton 2016-17",
+    "Everton 2019-20",
+    "Brighton 2019-20",
+    "Crystal Palace 2018-19",
+    "Bournemouth 2016-17",
+    "Everton 2017-18",
+    "Aston Villa 2025-26",
+    "Leeds 2025-26",
+    "Sunderland AFC 2025-26",
+    "Arsenal 2018-19",
+    "Man City 2013-14",
+    "Swansea 2017-18",
+    "Chelsea 2011-12",
+    "Southampton 2012-13",
+    "Newcastle 2012-13",
+    "West Ham 2019-20",
+    "Southampton 2013-14",
+    "Man United 2018-19",
+    "Stoke 2011-12",
+    "West Ham 2014-15",
+    "West Ham 2018-19",
+    "Chelsea 2014-15",
+    "Everton 2020-21",
+    "Fulham 2025-26",
+    "Norwich 2015-16",
+    "Liverpool 2021-22",
+    "Leicester 2014-15"
+   ]
+  },
+  {
+   "alive_before": 256,
+   "ties": 128,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Newcastle 2010-11",
+     "b": "Leicester 2018-19",
+     "w": "Leicester 2018-19",
+     "p_a": 0.451
+    },
+    {
+     "a": "Watford 2016-17",
+     "b": "Chelsea 2013-14",
+     "w": "Chelsea 2013-14",
+     "p_a": 0.151
+    },
+    {
+     "a": "Swansea 2013-14",
+     "b": "Man United 2023-24",
+     "w": "Swansea 2013-14",
+     "p_a": 0.37
+    },
+    {
+     "a": "Hull 2016-17",
+     "b": "Ipswich 2024-25",
+     "w": "Ipswich 2024-25",
+     "p_a": 0.576
+    },
+    {
+     "a": "Norwich 2011-12",
+     "b": "Man United 2021-22",
+     "w": "Man United 2021-22",
+     "p_a": 0.345
+    },
+    {
+     "a": "West Ham 2017-18",
+     "b": "Crystal Palace 2024-25",
+     "w": "Crystal Palace 2024-25",
+     "p_a": 0.359
+    },
+    {
+     "a": "Nott'm Forest 2025-26",
+     "b": "Sheffield Utd 2019-20",
+     "w": "Sheffield Utd 2019-20",
+     "p_a": 0.546
+    },
+    {
+     "a": "Chelsea 2015-16",
+     "b": "Arsenal 2017-18",
+     "w": "Arsenal 2017-18",
+     "p_a": 0.481
+    },
+    {
+     "a": "Everton 2019-20",
+     "b": "Everton 2017-18",
+     "w": "Everton 2019-20",
+     "p_a": 0.488
+    },
+    {
+     "a": "Sunderland AFC 2016-17",
+     "b": "Southampton 2017-18",
+     "w": "Southampton 2017-18",
+     "p_a": 0.37
+    },
+    {
+     "a": "Aston Villa 2022-23",
+     "b": "Stoke 2015-16",
+     "w": "Aston Villa 2022-23",
+     "p_a": 0.63
+    },
+    {
+     "a": "Southampton 2016-17",
+     "b": "Arsenal 2011-12",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.337
+    },
+    {
+     "a": "Everton 2014-15",
+     "b": "Burnley 2025-26",
+     "w": "Everton 2014-15",
+     "p_a": 0.74
+    },
+    {
+     "a": "Wolves 2025-26",
+     "b": "Blackburn 2011-12",
+     "w": "Wolves 2025-26",
+     "p_a": 0.483
+    },
+    {
+     "a": "Man City 2010-11",
+     "b": "Burnley 2020-21",
+     "w": "Burnley 2020-21",
+     "p_a": 0.702
+    },
+    {
+     "a": "Stoke 2016-17",
+     "b": "Bournemouth 2023-24",
+     "w": "Bournemouth 2023-24",
+     "p_a": 0.481
+    },
+    {
+     "a": "Aston Villa 2012-13",
+     "b": "Wolves 2019-20",
+     "w": "Wolves 2019-20",
+     "p_a": 0.336
+    },
+    {
+     "a": "West Brom 2011-12",
+     "b": "Fulham 2013-14",
+     "w": "West Brom 2011-12",
+     "p_a": 0.654
+    },
+    {
+     "a": "Burnley 2018-19",
+     "b": "Aston Villa 2013-14",
+     "w": "Aston Villa 2013-14",
+     "p_a": 0.579
+    },
+    {
+     "a": "Man United 2010-11",
+     "b": "Everton 2022-23",
+     "w": "Everton 2022-23",
+     "p_a": 0.769
+    },
+    {
+     "a": "Crystal Palace 2016-17",
+     "b": "West Brom 2015-16",
+     "w": "West Brom 2015-16",
+     "p_a": 0.502
+    },
+    {
+     "a": "Leeds 2022-23",
+     "b": "Liverpool 2020-21",
+     "w": "Liverpool 2020-21",
+     "p_a": 0.145
+    },
+    {
+     "a": "Brighton 2019-20",
+     "b": "Crystal Palace 2013-14",
+     "w": "Crystal Palace 2013-14",
+     "p_a": 0.466
+    },
+    {
+     "a": "Leeds 2025-26",
+     "b": "Liverpool 2017-18",
+     "w": "Liverpool 2017-18",
+     "p_a": 0.266
+    },
+    {
+     "a": "Southampton 2015-16",
+     "b": "Everton 2020-21",
+     "w": "Everton 2020-21",
+     "p_a": 0.621
+    },
+    {
+     "a": "Brighton 2021-22",
+     "b": "Tottenham 2011-12",
+     "w": "Tottenham 2011-12",
+     "p_a": 0.397
+    },
+    {
+     "a": "Norwich 2019-20",
+     "b": "Brighton 2023-24",
+     "w": "Brighton 2023-24",
+     "p_a": 0.266
+    },
+    {
+     "a": "Liverpool 2013-14",
+     "b": "West Ham 2019-20",
+     "w": "Liverpool 2013-14",
+     "p_a": 0.798
+    },
+    {
+     "a": "Wolves 2018-19",
+     "b": "Brighton 2022-23",
+     "w": "Wolves 2018-19",
+     "p_a": 0.437
+    },
+    {
+     "a": "Fulham 2018-19",
+     "b": "Blackpool 2010-11",
+     "w": "Blackpool 2010-11",
+     "p_a": 0.417
+    },
+    {
+     "a": "Man United 2014-15",
+     "b": "Aston Villa 2014-15",
+     "w": "Man United 2014-15",
+     "p_a": 0.792
+    },
+    {
+     "a": "Leicester 2020-21",
+     "b": "Man United 2018-19",
+     "w": "Man United 2018-19",
+     "p_a": 0.458
+    },
+    {
+     "a": "Leicester 2016-17",
+     "b": "Leeds 2020-21",
+     "w": "Leeds 2020-21",
+     "p_a": 0.428
+    },
+    {
+     "a": "Aston Villa 2024-25",
+     "b": "Man City 2022-23",
+     "w": "Aston Villa 2024-25",
+     "p_a": 0.256
+    },
+    {
+     "a": "Man United 2012-13",
+     "b": "Norwich 2015-16",
+     "w": "Norwich 2015-16",
+     "p_a": 0.883
+    },
+    {
+     "a": "Man City 2011-12",
+     "b": "Man United 2017-18",
+     "w": "Man City 2011-12",
+     "p_a": 0.545
+    },
+    {
+     "a": "Nott'm Forest 2024-25",
+     "b": "Fulham 2024-25",
+     "w": "Nott'm Forest 2024-25",
+     "p_a": 0.549
+    },
+    {
+     "a": "Arsenal 2024-25",
+     "b": "Newcastle 2025-26",
+     "w": "Newcastle 2025-26",
+     "p_a": 0.731
+    },
+    {
+     "a": "Man City 2019-20",
+     "b": "Crystal Palace 2023-24",
+     "w": "Man City 2019-20",
+     "p_a": 0.768
+    },
+    {
+     "a": "Watford 2018-19",
+     "b": "Brentford 2024-25",
+     "w": "Brentford 2024-25",
+     "p_a": 0.387
+    },
+    {
+     "a": "Everton 2024-25",
+     "b": "Stoke 2011-12",
+     "w": "Everton 2024-25",
+     "p_a": 0.621
+    },
+    {
+     "a": "West Ham 2020-21",
+     "b": "Bournemouth 2016-17",
+     "w": "West Ham 2020-21",
+     "p_a": 0.652
+    },
+    {
+     "a": "Sunderland AFC 2013-14",
+     "b": "Chelsea 2012-13",
+     "w": "Sunderland AFC 2013-14",
+     "p_a": 0.225
+    },
+    {
+     "a": "Brighton 2018-19",
+     "b": "Liverpool 2018-19",
+     "w": "Liverpool 2018-19",
+     "p_a": 0.089
+    },
+    {
+     "a": "Man City 2015-16",
+     "b": "Bournemouth 2024-25",
+     "w": "Bournemouth 2024-25",
+     "p_a": 0.604
+    },
+    {
+     "a": "Crystal Palace 2019-20",
+     "b": "Bournemouth 2015-16",
+     "w": "Crystal Palace 2019-20",
+     "p_a": 0.532
+    },
+    {
+     "a": "Aston Villa 2023-24",
+     "b": "Chelsea 2016-17",
+     "w": "Chelsea 2016-17",
+     "p_a": 0.299
+    },
+    {
+     "a": "Everton 2016-17",
+     "b": "West Ham 2022-23",
+     "w": "Everton 2016-17",
+     "p_a": 0.627
+    },
+    {
+     "a": "Huddersfield 2018-19",
+     "b": "Swansea 2017-18",
+     "w": "Swansea 2017-18",
+     "p_a": 0.34
+    },
+    {
+     "a": "West Brom 2012-13",
+     "b": "West Ham 2015-16",
+     "w": "West Ham 2015-16",
+     "p_a": 0.366
+    },
+    {
+     "a": "Liverpool 2014-15",
+     "b": "Crystal Palace 2018-19",
+     "w": "Crystal Palace 2018-19",
+     "p_a": 0.589
+    },
+    {
+     "a": "Wolves 2011-12",
+     "b": "Tottenham 2020-21",
+     "w": "Tottenham 2020-21",
+     "p_a": 0.182
+    },
+    {
+     "a": "Watford 2021-22",
+     "b": "Crystal Palace 2021-22",
+     "w": "Crystal Palace 2021-22",
+     "p_a": 0.246
+    },
+    {
+     "a": "Watford 2017-18",
+     "b": "Tottenham 2024-25",
+     "w": "Tottenham 2024-25",
+     "p_a": 0.451
+    },
+    {
+     "a": "Liverpool 2010-11",
+     "b": "Luton 2023-24",
+     "w": "Liverpool 2010-11",
+     "p_a": 0.76
+    },
+    {
+     "a": "Leicester 2015-16",
+     "b": "Newcastle 2022-23",
+     "w": "Leicester 2015-16",
+     "p_a": 0.538
+    },
+    {
+     "a": "Everton 2013-14",
+     "b": "Southampton 2013-14",
+     "w": "Everton 2013-14",
+     "p_a": 0.634
+    },
+    {
+     "a": "Man City 2014-15",
+     "b": "Brentford 2022-23",
+     "w": "Man City 2014-15",
+     "p_a": 0.684
+    },
+    {
+     "a": "Burnley 2019-20",
+     "b": "Swansea 2012-13",
+     "w": "Swansea 2012-13",
+     "p_a": 0.587
+    },
+    {
+     "a": "Crystal Palace 2025-26",
+     "b": "Newcastle 2012-13",
+     "w": "Newcastle 2012-13",
+     "p_a": 0.579
+    },
+    {
+     "a": "Crystal Palace 2017-18",
+     "b": "Man City 2016-17",
+     "w": "Man City 2016-17",
+     "p_a": 0.263
+    },
+    {
+     "a": "Bournemouth 2018-19",
+     "b": "Liverpool 2024-25",
+     "w": "Liverpool 2024-25",
+     "p_a": 0.18
+    },
+    {
+     "a": "Brighton 2024-25",
+     "b": "Everton 2010-11",
+     "w": "Everton 2010-11",
+     "p_a": 0.542
+    },
+    {
+     "a": "Wigan 2011-12",
+     "b": "Southampton 2021-22",
+     "w": "Southampton 2021-22",
+     "p_a": 0.576
+    },
+    {
+     "a": "Man United 2020-21",
+     "b": "Stoke 2017-18",
+     "w": "Man United 2020-21",
+     "p_a": 0.812
+    },
+    {
+     "a": "Southampton 2012-13",
+     "b": "Tottenham 2013-14",
+     "w": "Tottenham 2013-14",
+     "p_a": 0.323
+    },
+    {
+     "a": "Aston Villa 2019-20",
+     "b": "West Ham 2014-15",
+     "w": "Aston Villa 2019-20",
+     "p_a": 0.449
+    },
+    {
+     "a": "Liverpool 2023-24",
+     "b": "Man United 2025-26",
+     "w": "Liverpool 2023-24",
+     "p_a": 0.601
+    },
+    {
+     "a": "Middlesbrough 2016-17",
+     "b": "West Ham 2010-11",
+     "w": "Middlesbrough 2016-17",
+     "p_a": 0.456
+    },
+    {
+     "a": "Man United 2011-12",
+     "b": "Liverpool 2025-26",
+     "w": "Liverpool 2025-26",
+     "p_a": 0.642
+    },
+    {
+     "a": "Burnley 2016-17",
+     "b": "Nott'm Forest 2022-23",
+     "w": "Burnley 2016-17",
+     "p_a": 0.496
+    },
+    {
+     "a": "Chelsea 2024-25",
+     "b": "Swansea 2016-17",
+     "w": "Chelsea 2024-25",
+     "p_a": 0.717
+    },
+    {
+     "a": "Man City 2013-14",
+     "b": "Newcastle 2015-16",
+     "w": "Man City 2013-14",
+     "p_a": 0.861
+    },
+    {
+     "a": "Crystal Palace 2015-16",
+     "b": "Arsenal 2020-21",
+     "w": "Arsenal 2020-21",
+     "p_a": 0.274
+    },
+    {
+     "a": "Tottenham 2014-15",
+     "b": "Man City 2017-18",
+     "w": "Tottenham 2014-15",
+     "p_a": 0.213
+    },
+    {
+     "a": "Bournemouth 2019-20",
+     "b": "Stoke 2012-13",
+     "w": "Stoke 2012-13",
+     "p_a": 0.453
+    },
+    {
+     "a": "Sunderland AFC 2025-26",
+     "b": "Watford 2019-20",
+     "w": "Watford 2019-20",
+     "p_a": 0.617
+    },
+    {
+     "a": "Stoke 2010-11",
+     "b": "West Ham 2025-26",
+     "w": "Stoke 2010-11",
+     "p_a": 0.513
+    },
+    {
+     "a": "Leicester 2024-25",
+     "b": "West Brom 2014-15",
+     "w": "West Brom 2014-15",
+     "p_a": 0.325
+    },
+    {
+     "a": "Crystal Palace 2020-21",
+     "b": "Everton 2015-16",
+     "w": "Everton 2015-16",
+     "p_a": 0.408
+    },
+    {
+     "a": "Tottenham 2018-19",
+     "b": "Brentford 2021-22",
+     "w": "Tottenham 2018-19",
+     "p_a": 0.697
+    },
+    {
+     "a": "Chelsea 2010-11",
+     "b": "Newcastle 2014-15",
+     "w": "Chelsea 2010-11",
+     "p_a": 0.76
+    },
+    {
+     "a": "QPR 2014-15",
+     "b": "Tottenham 2010-11",
+     "w": "QPR 2014-15",
+     "p_a": 0.263
+    },
+    {
+     "a": "Tottenham 2022-23",
+     "b": "Arsenal 2019-20",
+     "w": "Tottenham 2022-23",
+     "p_a": 0.457
+    },
+    {
+     "a": "Leicester 2019-20",
+     "b": "Everton 2025-26",
+     "w": "Everton 2025-26",
+     "p_a": 0.558
+    },
+    {
+     "a": "Chelsea 2020-21",
+     "b": "Sunderland AFC 2014-15",
+     "w": "Chelsea 2020-21",
+     "p_a": 0.738
+    },
+    {
+     "a": "Norwich 2013-14",
+     "b": "Leicester 2022-23",
+     "w": "Leicester 2022-23",
+     "p_a": 0.411
+    },
+    {
+     "a": "Arsenal 2022-23",
+     "b": "Leicester 2014-15",
+     "w": "Arsenal 2022-23",
+     "p_a": 0.767
+    },
+    {
+     "a": "Sunderland AFC 2015-16",
+     "b": "Man City 2024-25",
+     "w": "Man City 2024-25",
+     "p_a": 0.211
+    },
+    {
+     "a": "Burnley 2014-15",
+     "b": "Crystal Palace 2014-15",
+     "w": "Burnley 2014-15",
+     "p_a": 0.368
+    },
+    {
+     "a": "Leicester 2021-22",
+     "b": "Chelsea 2023-24",
+     "w": "Chelsea 2023-24",
+     "p_a": 0.426
+    },
+    {
+     "a": "Arsenal 2013-14",
+     "b": "Nott'm Forest 2023-24",
+     "w": "Nott'm Forest 2023-24",
+     "p_a": 0.789
+    },
+    {
+     "a": "Tottenham 2021-22",
+     "b": "Fulham 2010-11",
+     "w": "Fulham 2010-11",
+     "p_a": 0.661
+    },
+    {
+     "a": "Tottenham 2017-18",
+     "b": "Stoke 2014-15",
+     "w": "Tottenham 2017-18",
+     "p_a": 0.734
+    },
+    {
+     "a": "Sunderland AFC 2010-11",
+     "b": "Chelsea 2014-15",
+     "w": "Chelsea 2014-15",
+     "p_a": 0.174
+    },
+    {
+     "a": "Man City 2012-13",
+     "b": "Aston Villa 2025-26",
+     "w": "Man City 2012-13",
+     "p_a": 0.624
+    },
+    {
+     "a": "Bolton Wanderers 2011-12",
+     "b": "Chelsea 2018-19",
+     "w": "Bolton Wanderers 2011-12",
+     "p_a": 0.211
+    },
+    {
+     "a": "Birmingham 2010-11",
+     "b": "Cardiff 2013-14",
+     "w": "Birmingham 2010-11",
+     "p_a": 0.616
+    },
+    {
+     "a": "Liverpool 2016-17",
+     "b": "Man United 2013-14",
+     "w": "Liverpool 2016-17",
+     "p_a": 0.542
+    },
+    {
+     "a": "Chelsea 2021-22",
+     "b": "Sunderland AFC 2011-12",
+     "w": "Chelsea 2021-22",
+     "p_a": 0.735
+    },
+    {
+     "a": "Southampton 2022-23",
+     "b": "Newcastle 2019-20",
+     "w": "Newcastle 2019-20",
+     "p_a": 0.332
+    },
+    {
+     "a": "Crystal Palace 2022-23",
+     "b": "Fulham 2025-26",
+     "w": "Fulham 2025-26",
+     "p_a": 0.46
+    },
+    {
+     "a": "Fulham 2011-12",
+     "b": "Arsenal 2014-15",
+     "w": "Arsenal 2014-15",
+     "p_a": 0.263
+    },
+    {
+     "a": "Watford 2015-16",
+     "b": "Blackburn 2010-11",
+     "w": "Watford 2015-16",
+     "p_a": 0.481
+    },
+    {
+     "a": "Bournemouth 2022-23",
+     "b": "Wolves 2021-22",
+     "w": "Bournemouth 2022-23",
+     "p_a": 0.405
+    },
+    {
+     "a": "West Brom 2010-11",
+     "b": "Newcastle 2024-25",
+     "w": "Newcastle 2024-25",
+     "p_a": 0.318
+    },
+    {
+     "a": "Man City 2020-21",
+     "b": "Wolves 2022-23",
+     "w": "Man City 2020-21",
+     "p_a": 0.846
+    },
+    {
+     "a": "Wigan 2010-11",
+     "b": "Liverpool 2015-16",
+     "w": "Liverpool 2015-16",
+     "p_a": 0.336
+    },
+    {
+     "a": "Southampton 2020-21",
+     "b": "Aston Villa 2020-21",
+     "w": "Aston Villa 2020-21",
+     "p_a": 0.408
+    },
+    {
+     "a": "Liverpool 2021-22",
+     "b": "Arsenal 2016-17",
+     "w": "Arsenal 2016-17",
+     "p_a": 0.673
+    },
+    {
+     "a": "West Ham 2012-13",
+     "b": "Aston Villa 2021-22",
+     "w": "West Ham 2012-13",
+     "p_a": 0.45
+    },
+    {
+     "a": "Tottenham 2023-24",
+     "b": "Chelsea 2011-12",
+     "w": "Tottenham 2023-24",
+     "p_a": 0.498
+    },
+    {
+     "a": "QPR 2012-13",
+     "b": "Tottenham 2012-13",
+     "w": "Tottenham 2012-13",
+     "p_a": 0.164
+    },
+    {
+     "a": "Arsenal 2025-26",
+     "b": "Southampton 2014-15",
+     "w": "Arsenal 2025-26",
+     "p_a": 0.754
+    },
+    {
+     "a": "Chelsea 2019-20",
+     "b": "Swansea 2011-12",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.688
+    },
+    {
+     "a": "Chelsea 2017-18",
+     "b": "West Ham 2018-19",
+     "w": "Chelsea 2017-18",
+     "p_a": 0.658
+    },
+    {
+     "a": "Fulham 2012-13",
+     "b": "Arsenal 2023-24",
+     "w": "Arsenal 2023-24",
+     "p_a": 0.15
+    },
+    {
+     "a": "Man City 2018-19",
+     "b": "Arsenal 2012-13",
+     "w": "Man City 2018-19",
+     "p_a": 0.721
+    },
+    {
+     "a": "Chelsea 2025-26",
+     "b": "Arsenal 2018-19",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.394
+    },
+    {
+     "a": "Tottenham 2016-17",
+     "b": "Liverpool 2011-12",
+     "w": "Tottenham 2016-17",
+     "p_a": 0.776
+    },
+    {
+     "a": "Brentford 2025-26",
+     "b": "Huddersfield 2017-18",
+     "w": "Huddersfield 2017-18",
+     "p_a": 0.69
+    },
+    {
+     "a": "Everton 2012-13",
+     "b": "Burnley 2023-24",
+     "w": "Everton 2012-13",
+     "p_a": 0.788
+    },
+    {
+     "a": "West Ham 2023-24",
+     "b": "Tottenham 2015-16",
+     "w": "Tottenham 2015-16",
+     "p_a": 0.297
+    },
+    {
+     "a": "Liverpool 2022-23",
+     "b": "Man City 2021-22",
+     "w": "Liverpool 2022-23",
+     "p_a": 0.341
+    },
+    {
+     "a": "Wigan 2012-13",
+     "b": "Newcastle 2017-18",
+     "w": "Wigan 2012-13",
+     "p_a": 0.419
+    },
+    {
+     "a": "Swansea 2014-15",
+     "b": "Sheffield Utd 2020-21",
+     "w": "Swansea 2014-15",
+     "p_a": 0.701
+    },
+    {
+     "a": "Arsenal 2021-22",
+     "b": "Man City 2023-24",
+     "w": "Man City 2023-24",
+     "p_a": 0.24
+    },
+    {
+     "a": "Man City 2025-26",
+     "b": "Fulham 2022-23",
+     "w": "Man City 2025-26",
+     "p_a": 0.778
+    }
+   ],
+   "survivors": [
+    "Leicester 2018-19",
+    "Chelsea 2013-14",
+    "Swansea 2013-14",
+    "Ipswich 2024-25",
+    "Man United 2021-22",
+    "Crystal Palace 2024-25",
+    "Sheffield Utd 2019-20",
+    "Arsenal 2017-18",
+    "Everton 2019-20",
+    "Southampton 2017-18",
+    "Aston Villa 2022-23",
+    "Arsenal 2011-12",
+    "Everton 2014-15",
+    "Wolves 2025-26",
+    "Burnley 2020-21",
+    "Bournemouth 2023-24",
+    "Wolves 2019-20",
+    "West Brom 2011-12",
+    "Aston Villa 2013-14",
+    "Everton 2022-23",
+    "West Brom 2015-16",
+    "Liverpool 2020-21",
+    "Crystal Palace 2013-14",
+    "Liverpool 2017-18",
+    "Everton 2020-21",
+    "Tottenham 2011-12",
+    "Brighton 2023-24",
+    "Liverpool 2013-14",
+    "Wolves 2018-19",
+    "Blackpool 2010-11",
+    "Man United 2014-15",
+    "Man United 2018-19",
+    "Leeds 2020-21",
+    "Aston Villa 2024-25",
+    "Norwich 2015-16",
+    "Man City 2011-12",
+    "Nott'm Forest 2024-25",
+    "Newcastle 2025-26",
+    "Man City 2019-20",
+    "Brentford 2024-25",
+    "Everton 2024-25",
+    "West Ham 2020-21",
+    "Sunderland AFC 2013-14",
+    "Liverpool 2018-19",
+    "Bournemouth 2024-25",
+    "Crystal Palace 2019-20",
+    "Chelsea 2016-17",
+    "Everton 2016-17",
+    "Swansea 2017-18",
+    "West Ham 2015-16",
+    "Crystal Palace 2018-19",
+    "Tottenham 2020-21",
+    "Crystal Palace 2021-22",
+    "Tottenham 2024-25",
+    "Liverpool 2010-11",
+    "Leicester 2015-16",
+    "Everton 2013-14",
+    "Man City 2014-15",
+    "Swansea 2012-13",
+    "Newcastle 2012-13",
+    "Man City 2016-17",
+    "Liverpool 2024-25",
+    "Everton 2010-11",
+    "Southampton 2021-22",
+    "Man United 2020-21",
+    "Tottenham 2013-14",
+    "Aston Villa 2019-20",
+    "Liverpool 2023-24",
+    "Middlesbrough 2016-17",
+    "Liverpool 2025-26",
+    "Burnley 2016-17",
+    "Chelsea 2024-25",
+    "Man City 2013-14",
+    "Arsenal 2020-21",
+    "Tottenham 2014-15",
+    "Stoke 2012-13",
+    "Watford 2019-20",
+    "Stoke 2010-11",
+    "West Brom 2014-15",
+    "Everton 2015-16",
+    "Tottenham 2018-19",
+    "Chelsea 2010-11",
+    "QPR 2014-15",
+    "Tottenham 2022-23",
+    "Everton 2025-26",
+    "Chelsea 2020-21",
+    "Leicester 2022-23",
+    "Arsenal 2022-23",
+    "Man City 2024-25",
+    "Burnley 2014-15",
+    "Chelsea 2023-24",
+    "Nott'm Forest 2023-24",
+    "Fulham 2010-11",
+    "Tottenham 2017-18",
+    "Chelsea 2014-15",
+    "Man City 2012-13",
+    "Bolton Wanderers 2011-12",
+    "Birmingham 2010-11",
+    "Liverpool 2016-17",
+    "Chelsea 2021-22",
+    "Newcastle 2019-20",
+    "Fulham 2025-26",
+    "Arsenal 2014-15",
+    "Watford 2015-16",
+    "Bournemouth 2022-23",
+    "Newcastle 2024-25",
+    "Man City 2020-21",
+    "Liverpool 2015-16",
+    "Aston Villa 2020-21",
+    "Arsenal 2016-17",
+    "West Ham 2012-13",
+    "Tottenham 2023-24",
+    "Tottenham 2012-13",
+    "Arsenal 2025-26",
+    "Chelsea 2019-20",
+    "Chelsea 2017-18",
+    "Arsenal 2023-24",
+    "Man City 2018-19",
+    "Arsenal 2018-19",
+    "Tottenham 2016-17",
+    "Huddersfield 2017-18",
+    "Everton 2012-13",
+    "Tottenham 2015-16",
+    "Liverpool 2022-23",
+    "Wigan 2012-13",
+    "Swansea 2014-15",
+    "Man City 2023-24",
+    "Man City 2025-26"
+   ]
+  },
+  {
+   "alive_before": 128,
+   "ties": 64,
+   "byes": 0,
+   "results": [
+    {
+     "a": "West Ham 2012-13",
+     "b": "West Brom 2015-16",
+     "w": "West Ham 2012-13",
+     "p_a": 0.516
+    },
+    {
+     "a": "Sunderland AFC 2013-14",
+     "b": "Stoke 2012-13",
+     "w": "Stoke 2012-13",
+     "p_a": 0.495
+    },
+    {
+     "a": "Tottenham 2018-19",
+     "b": "Brighton 2023-24",
+     "w": "Tottenham 2018-19",
+     "p_a": 0.685
+    },
+    {
+     "a": "Chelsea 2016-17",
+     "b": "Man United 2021-22",
+     "w": "Chelsea 2016-17",
+     "p_a": 0.731
+    },
+    {
+     "a": "Tottenham 2024-25",
+     "b": "Newcastle 2025-26",
+     "w": "Tottenham 2024-25",
+     "p_a": 0.394
+    },
+    {
+     "a": "Liverpool 2017-18",
+     "b": "Fulham 2025-26",
+     "w": "Liverpool 2017-18",
+     "p_a": 0.717
+    },
+    {
+     "a": "Crystal Palace 2021-22",
+     "b": "Ipswich 2024-25",
+     "w": "Crystal Palace 2021-22",
+     "p_a": 0.746
+    },
+    {
+     "a": "Tottenham 2011-12",
+     "b": "Tottenham 2016-17",
+     "w": "Tottenham 2016-17",
+     "p_a": 0.306
+    },
+    {
+     "a": "Arsenal 2022-23",
+     "b": "Everton 2025-26",
+     "w": "Arsenal 2022-23",
+     "p_a": 0.728
+    },
+    {
+     "a": "Wigan 2012-13",
+     "b": "Liverpool 2023-24",
+     "w": "Liverpool 2023-24",
+     "p_a": 0.167
+    },
+    {
+     "a": "Aston Villa 2024-25",
+     "b": "Everton 2010-11",
+     "w": "Everton 2010-11",
+     "p_a": 0.585
+    },
+    {
+     "a": "Man City 2018-19",
+     "b": "Fulham 2010-11",
+     "w": "Man City 2018-19",
+     "p_a": 0.845
+    },
+    {
+     "a": "Man City 2019-20",
+     "b": "Crystal Palace 2024-25",
+     "w": "Man City 2019-20",
+     "p_a": 0.736
+    },
+    {
+     "a": "Tottenham 2015-16",
+     "b": "Newcastle 2019-20",
+     "w": "Tottenham 2015-16",
+     "p_a": 0.724
+    },
+    {
+     "a": "Aston Villa 2013-14",
+     "b": "Chelsea 2021-22",
+     "w": "Chelsea 2021-22",
+     "p_a": 0.197
+    },
+    {
+     "a": "Leicester 2015-16",
+     "b": "Man City 2023-24",
+     "w": "Leicester 2015-16",
+     "p_a": 0.297
+    },
+    {
+     "a": "Liverpool 2013-14",
+     "b": "Nott'm Forest 2023-24",
+     "w": "Nott'm Forest 2023-24",
+     "p_a": 0.83
+    },
+    {
+     "a": "Bournemouth 2024-25",
+     "b": "Liverpool 2018-19",
+     "w": "Liverpool 2018-19",
+     "p_a": 0.201
+    },
+    {
+     "a": "Arsenal 2020-21",
+     "b": "Liverpool 2016-17",
+     "w": "Arsenal 2020-21",
+     "p_a": 0.441
+    },
+    {
+     "a": "West Ham 2015-16",
+     "b": "Nott'm Forest 2024-25",
+     "w": "Nott'm Forest 2024-25",
+     "p_a": 0.517
+    },
+    {
+     "a": "Chelsea 2010-11",
+     "b": "Swansea 2012-13",
+     "w": "Swansea 2012-13",
+     "p_a": 0.701
+    },
+    {
+     "a": "Chelsea 2024-25",
+     "b": "Sheffield Utd 2019-20",
+     "w": "Chelsea 2024-25",
+     "p_a": 0.656
+    },
+    {
+     "a": "Everton 2019-20",
+     "b": "Chelsea 2019-20",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.36
+    },
+    {
+     "a": "Everton 2015-16",
+     "b": "Crystal Palace 2013-14",
+     "w": "Everton 2015-16",
+     "p_a": 0.536
+    },
+    {
+     "a": "Wolves 2019-20",
+     "b": "Man City 2013-14",
+     "w": "Man City 2013-14",
+     "p_a": 0.258
+    },
+    {
+     "a": "Blackpool 2010-11",
+     "b": "Arsenal 2018-19",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.243
+    },
+    {
+     "a": "Everton 2016-17",
+     "b": "Arsenal 2023-24",
+     "w": "Arsenal 2023-24",
+     "p_a": 0.257
+    },
+    {
+     "a": "Man City 2014-15",
+     "b": "Crystal Palace 2019-20",
+     "w": "Crystal Palace 2019-20",
+     "p_a": 0.821
+    },
+    {
+     "a": "West Ham 2020-21",
+     "b": "Liverpool 2024-25",
+     "w": "Liverpool 2024-25",
+     "p_a": 0.3
+    },
+    {
+     "a": "Man United 2020-21",
+     "b": "Southampton 2021-22",
+     "w": "Man United 2020-21",
+     "p_a": 0.809
+    },
+    {
+     "a": "Chelsea 2020-21",
+     "b": "Swansea 2017-18",
+     "w": "Chelsea 2020-21",
+     "p_a": 0.763
+    },
+    {
+     "a": "Chelsea 2013-14",
+     "b": "Bournemouth 2023-24",
+     "w": "Bournemouth 2023-24",
+     "p_a": 0.787
+    },
+    {
+     "a": "Tottenham 2013-14",
+     "b": "Tottenham 2014-15",
+     "w": "Tottenham 2013-14",
+     "p_a": 0.524
+    },
+    {
+     "a": "Man City 2012-13",
+     "b": "Aston Villa 2022-23",
+     "w": "Man City 2012-13",
+     "p_a": 0.63
+    },
+    {
+     "a": "Chelsea 2014-15",
+     "b": "Man City 2016-17",
+     "w": "Man City 2016-17",
+     "p_a": 0.557
+    },
+    {
+     "a": "Man United 2014-15",
+     "b": "Chelsea 2017-18",
+     "w": "Chelsea 2017-18",
+     "p_a": 0.513
+    },
+    {
+     "a": "Arsenal 2014-15",
+     "b": "Bolton Wanderers 2011-12",
+     "w": "Arsenal 2014-15",
+     "p_a": 0.842
+    },
+    {
+     "a": "Crystal Palace 2018-19",
+     "b": "Arsenal 2025-26",
+     "w": "Arsenal 2025-26",
+     "p_a": 0.232
+    },
+    {
+     "a": "Everton 2013-14",
+     "b": "QPR 2014-15",
+     "w": "Everton 2013-14",
+     "p_a": 0.809
+    },
+    {
+     "a": "Swansea 2014-15",
+     "b": "Man City 2024-25",
+     "w": "Man City 2024-25",
+     "p_a": 0.246
+    },
+    {
+     "a": "Burnley 2016-17",
+     "b": "Watford 2015-16",
+     "w": "Burnley 2016-17",
+     "p_a": 0.485
+    },
+    {
+     "a": "Burnley 2014-15",
+     "b": "Everton 2014-15",
+     "w": "Everton 2014-15",
+     "p_a": 0.339
+    },
+    {
+     "a": "West Brom 2011-12",
+     "b": "West Brom 2014-15",
+     "w": "West Brom 2011-12",
+     "p_a": 0.507
+    },
+    {
+     "a": "Norwich 2015-16",
+     "b": "Tottenham 2017-18",
+     "w": "Tottenham 2017-18",
+     "p_a": 0.126
+    },
+    {
+     "a": "Man City 2011-12",
+     "b": "Everton 2024-25",
+     "w": "Everton 2024-25",
+     "p_a": 0.746
+    },
+    {
+     "a": "Arsenal 2017-18",
+     "b": "Everton 2020-21",
+     "w": "Everton 2020-21",
+     "p_a": 0.61
+    },
+    {
+     "a": "Man United 2018-19",
+     "b": "Leicester 2022-23",
+     "w": "Leicester 2022-23",
+     "p_a": 0.701
+    },
+    {
+     "a": "Man City 2025-26",
+     "b": "Liverpool 2025-26",
+     "w": "Liverpool 2025-26",
+     "p_a": 0.648
+    },
+    {
+     "a": "Tottenham 2023-24",
+     "b": "Liverpool 2022-23",
+     "w": "Liverpool 2022-23",
+     "p_a": 0.352
+    },
+    {
+     "a": "Leeds 2020-21",
+     "b": "Leicester 2018-19",
+     "w": "Leicester 2018-19",
+     "p_a": 0.561
+    },
+    {
+     "a": "Newcastle 2012-13",
+     "b": "Liverpool 2020-21",
+     "w": "Liverpool 2020-21",
+     "p_a": 0.197
+    },
+    {
+     "a": "Everton 2012-13",
+     "b": "Middlesbrough 2016-17",
+     "w": "Everton 2012-13",
+     "p_a": 0.785
+    },
+    {
+     "a": "Birmingham 2010-11",
+     "b": "Burnley 2020-21",
+     "w": "Birmingham 2010-11",
+     "p_a": 0.456
+    },
+    {
+     "a": "Man City 2020-21",
+     "b": "Aston Villa 2019-20",
+     "w": "Man City 2020-21",
+     "p_a": 0.871
+    },
+    {
+     "a": "Bournemouth 2022-23",
+     "b": "Tottenham 2020-21",
+     "w": "Tottenham 2020-21",
+     "p_a": 0.258
+    },
+    {
+     "a": "Tottenham 2022-23",
+     "b": "Arsenal 2016-17",
+     "w": "Tottenham 2022-23",
+     "p_a": 0.357
+    },
+    {
+     "a": "Brentford 2024-25",
+     "b": "Swansea 2013-14",
+     "w": "Swansea 2013-14",
+     "p_a": 0.601
+    },
+    {
+     "a": "Huddersfield 2017-18",
+     "b": "Wolves 2025-26",
+     "w": "Wolves 2025-26",
+     "p_a": 0.549
+    },
+    {
+     "a": "Chelsea 2023-24",
+     "b": "Liverpool 2015-16",
+     "w": "Chelsea 2023-24",
+     "p_a": 0.52
+    },
+    {
+     "a": "Wolves 2018-19",
+     "b": "Arsenal 2011-12",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.377
+    },
+    {
+     "a": "Stoke 2010-11",
+     "b": "Watford 2019-20",
+     "w": "Stoke 2010-11",
+     "p_a": 0.574
+    },
+    {
+     "a": "Everton 2022-23",
+     "b": "Liverpool 2010-11",
+     "w": "Everton 2022-23",
+     "p_a": 0.329
+    },
+    {
+     "a": "Newcastle 2024-25",
+     "b": "Aston Villa 2020-21",
+     "w": "Newcastle 2024-25",
+     "p_a": 0.634
+    },
+    {
+     "a": "Southampton 2017-18",
+     "b": "Tottenham 2012-13",
+     "w": "Tottenham 2012-13",
+     "p_a": 0.244
+    }
+   ],
+   "survivors": [
+    "West Ham 2012-13",
+    "Stoke 2012-13",
+    "Tottenham 2018-19",
+    "Chelsea 2016-17",
+    "Tottenham 2024-25",
+    "Liverpool 2017-18",
+    "Crystal Palace 2021-22",
+    "Tottenham 2016-17",
+    "Arsenal 2022-23",
+    "Liverpool 2023-24",
+    "Everton 2010-11",
+    "Man City 2018-19",
+    "Man City 2019-20",
+    "Tottenham 2015-16",
+    "Chelsea 2021-22",
+    "Leicester 2015-16",
+    "Nott'm Forest 2023-24",
+    "Liverpool 2018-19",
+    "Arsenal 2020-21",
+    "Nott'm Forest 2024-25",
+    "Swansea 2012-13",
+    "Chelsea 2024-25",
+    "Chelsea 2019-20",
+    "Everton 2015-16",
+    "Man City 2013-14",
+    "Arsenal 2018-19",
+    "Arsenal 2023-24",
+    "Crystal Palace 2019-20",
+    "Liverpool 2024-25",
+    "Man United 2020-21",
+    "Chelsea 2020-21",
+    "Bournemouth 2023-24",
+    "Tottenham 2013-14",
+    "Man City 2012-13",
+    "Man City 2016-17",
+    "Chelsea 2017-18",
+    "Arsenal 2014-15",
+    "Arsenal 2025-26",
+    "Everton 2013-14",
+    "Man City 2024-25",
+    "Burnley 2016-17",
+    "Everton 2014-15",
+    "West Brom 2011-12",
+    "Tottenham 2017-18",
+    "Everton 2024-25",
+    "Everton 2020-21",
+    "Leicester 2022-23",
+    "Liverpool 2025-26",
+    "Liverpool 2022-23",
+    "Leicester 2018-19",
+    "Liverpool 2020-21",
+    "Everton 2012-13",
+    "Birmingham 2010-11",
+    "Man City 2020-21",
+    "Tottenham 2020-21",
+    "Tottenham 2022-23",
+    "Swansea 2013-14",
+    "Wolves 2025-26",
+    "Chelsea 2023-24",
+    "Arsenal 2011-12",
+    "Stoke 2010-11",
+    "Everton 2022-23",
+    "Newcastle 2024-25",
+    "Tottenham 2012-13"
+   ]
+  },
+  {
+   "alive_before": 64,
+   "ties": 32,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Swansea 2012-13",
+     "b": "Tottenham 2022-23",
+     "w": "Tottenham 2022-23",
+     "p_a": 0.363
+    },
+    {
+     "a": "Arsenal 2011-12",
+     "b": "Bournemouth 2023-24",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.685
+    },
+    {
+     "a": "Swansea 2013-14",
+     "b": "Leicester 2022-23",
+     "w": "Leicester 2022-23",
+     "p_a": 0.539
+    },
+    {
+     "a": "Arsenal 2023-24",
+     "b": "Chelsea 2019-20",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.706
+    },
+    {
+     "a": "Liverpool 2023-24",
+     "b": "Wolves 2025-26",
+     "w": "Liverpool 2023-24",
+     "p_a": 0.872
+    },
+    {
+     "a": "Leicester 2015-16",
+     "b": "Chelsea 2023-24",
+     "w": "Chelsea 2023-24",
+     "p_a": 0.591
+    },
+    {
+     "a": "Liverpool 2017-18",
+     "b": "Newcastle 2024-25",
+     "w": "Liverpool 2017-18",
+     "p_a": 0.615
+    },
+    {
+     "a": "Liverpool 2018-19",
+     "b": "Tottenham 2018-19",
+     "w": "Liverpool 2018-19",
+     "p_a": 0.721
+    },
+    {
+     "a": "Chelsea 2021-22",
+     "b": "West Ham 2012-13",
+     "w": "West Ham 2012-13",
+     "p_a": 0.739
+    },
+    {
+     "a": "Arsenal 2014-15",
+     "b": "Liverpool 2024-25",
+     "w": "Arsenal 2014-15",
+     "p_a": 0.449
+    },
+    {
+     "a": "Everton 2024-25",
+     "b": "Burnley 2016-17",
+     "w": "Burnley 2016-17",
+     "p_a": 0.641
+    },
+    {
+     "a": "Everton 2020-21",
+     "b": "Everton 2013-14",
+     "w": "Everton 2020-21",
+     "p_a": 0.35
+    },
+    {
+     "a": "Tottenham 2013-14",
+     "b": "Man City 2020-21",
+     "w": "Tottenham 2013-14",
+     "p_a": 0.288
+    },
+    {
+     "a": "Liverpool 2020-21",
+     "b": "Chelsea 2016-17",
+     "w": "Liverpool 2020-21",
+     "p_a": 0.43
+    },
+    {
+     "a": "Chelsea 2020-21",
+     "b": "Everton 2022-23",
+     "w": "Everton 2022-23",
+     "p_a": 0.739
+    },
+    {
+     "a": "Tottenham 2015-16",
+     "b": "Nott'm Forest 2024-25",
+     "w": "Tottenham 2015-16",
+     "p_a": 0.617
+    },
+    {
+     "a": "Crystal Palace 2019-20",
+     "b": "Man United 2020-21",
+     "w": "Man United 2020-21",
+     "p_a": 0.222
+    },
+    {
+     "a": "Stoke 2012-13",
+     "b": "Liverpool 2025-26",
+     "w": "Liverpool 2025-26",
+     "p_a": 0.279
+    },
+    {
+     "a": "Man City 2016-17",
+     "b": "Crystal Palace 2021-22",
+     "w": "Man City 2016-17",
+     "p_a": 0.718
+    },
+    {
+     "a": "Tottenham 2012-13",
+     "b": "Chelsea 2024-25",
+     "w": "Tottenham 2012-13",
+     "p_a": 0.53
+    },
+    {
+     "a": "Tottenham 2017-18",
+     "b": "Man City 2019-20",
+     "w": "Man City 2019-20",
+     "p_a": 0.438
+    },
+    {
+     "a": "Everton 2012-13",
+     "b": "Man City 2012-13",
+     "w": "Man City 2012-13",
+     "p_a": 0.39
+    },
+    {
+     "a": "Chelsea 2017-18",
+     "b": "Tottenham 2016-17",
+     "w": "Chelsea 2017-18",
+     "p_a": 0.346
+    },
+    {
+     "a": "Everton 2014-15",
+     "b": "Leicester 2018-19",
+     "w": "Leicester 2018-19",
+     "p_a": 0.506
+    },
+    {
+     "a": "Tottenham 2020-21",
+     "b": "Man City 2024-25",
+     "w": "Tottenham 2020-21",
+     "p_a": 0.345
+    },
+    {
+     "a": "West Brom 2011-12",
+     "b": "Birmingham 2010-11",
+     "w": "Birmingham 2010-11",
+     "p_a": 0.577
+    },
+    {
+     "a": "Everton 2015-16",
+     "b": "Arsenal 2025-26",
+     "w": "Arsenal 2025-26",
+     "p_a": 0.201
+    },
+    {
+     "a": "Man City 2013-14",
+     "b": "Arsenal 2022-23",
+     "w": "Arsenal 2022-23",
+     "p_a": 0.608
+    },
+    {
+     "a": "Liverpool 2022-23",
+     "b": "Tottenham 2024-25",
+     "w": "Liverpool 2022-23",
+     "p_a": 0.777
+    },
+    {
+     "a": "Everton 2010-11",
+     "b": "Arsenal 2018-19",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.403
+    },
+    {
+     "a": "Arsenal 2020-21",
+     "b": "Nott'm Forest 2023-24",
+     "w": "Arsenal 2020-21",
+     "p_a": 0.733
+    },
+    {
+     "a": "Man City 2018-19",
+     "b": "Stoke 2010-11",
+     "w": "Man City 2018-19",
+     "p_a": 0.878
+    }
+   ],
+   "survivors": [
+    "Tottenham 2022-23",
+    "Arsenal 2011-12",
+    "Leicester 2022-23",
+    "Chelsea 2019-20",
+    "Liverpool 2023-24",
+    "Chelsea 2023-24",
+    "Liverpool 2017-18",
+    "Liverpool 2018-19",
+    "West Ham 2012-13",
+    "Arsenal 2014-15",
+    "Burnley 2016-17",
+    "Everton 2020-21",
+    "Tottenham 2013-14",
+    "Liverpool 2020-21",
+    "Everton 2022-23",
+    "Tottenham 2015-16",
+    "Man United 2020-21",
+    "Liverpool 2025-26",
+    "Man City 2016-17",
+    "Tottenham 2012-13",
+    "Man City 2019-20",
+    "Man City 2012-13",
+    "Chelsea 2017-18",
+    "Leicester 2018-19",
+    "Tottenham 2020-21",
+    "Birmingham 2010-11",
+    "Arsenal 2025-26",
+    "Arsenal 2022-23",
+    "Liverpool 2022-23",
+    "Arsenal 2018-19",
+    "Arsenal 2020-21",
+    "Man City 2018-19"
+   ]
+  },
+  {
+   "alive_before": 32,
+   "ties": 16,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Tottenham 2013-14",
+     "b": "Man City 2018-19",
+     "w": "Man City 2018-19",
+     "p_a": 0.208
+    },
+    {
+     "a": "Liverpool 2023-24",
+     "b": "Liverpool 2025-26",
+     "w": "Liverpool 2023-24",
+     "p_a": 0.636
+    },
+    {
+     "a": "Birmingham 2010-11",
+     "b": "Arsenal 2011-12",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.244
+    },
+    {
+     "a": "Liverpool 2018-19",
+     "b": "Tottenham 2015-16",
+     "w": "Liverpool 2018-19",
+     "p_a": 0.712
+    },
+    {
+     "a": "Liverpool 2017-18",
+     "b": "Arsenal 2020-21",
+     "w": "Liverpool 2017-18",
+     "p_a": 0.605
+    },
+    {
+     "a": "Everton 2020-21",
+     "b": "Chelsea 2023-24",
+     "w": "Everton 2020-21",
+     "p_a": 0.395
+    },
+    {
+     "a": "Man City 2019-20",
+     "b": "Liverpool 2022-23",
+     "w": "Man City 2019-20",
+     "p_a": 0.613
+    },
+    {
+     "a": "West Ham 2012-13",
+     "b": "Arsenal 2018-19",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.302
+    },
+    {
+     "a": "Tottenham 2022-23",
+     "b": "Everton 2022-23",
+     "w": "Tottenham 2022-23",
+     "p_a": 0.671
+    },
+    {
+     "a": "Arsenal 2022-23",
+     "b": "Tottenham 2020-21",
+     "w": "Tottenham 2020-21",
+     "p_a": 0.622
+    },
+    {
+     "a": "Chelsea 2017-18",
+     "b": "Man United 2020-21",
+     "w": "Chelsea 2017-18",
+     "p_a": 0.438
+    },
+    {
+     "a": "Chelsea 2019-20",
+     "b": "Leicester 2018-19",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.615
+    },
+    {
+     "a": "Tottenham 2012-13",
+     "b": "Man City 2012-13",
+     "w": "Man City 2012-13",
+     "p_a": 0.45
+    },
+    {
+     "a": "Liverpool 2020-21",
+     "b": "Arsenal 2014-15",
+     "w": "Liverpool 2020-21",
+     "p_a": 0.497
+    },
+    {
+     "a": "Man City 2016-17",
+     "b": "Arsenal 2025-26",
+     "w": "Man City 2016-17",
+     "p_a": 0.421
+    },
+    {
+     "a": "Burnley 2016-17",
+     "b": "Leicester 2022-23",
+     "w": "Leicester 2022-23",
+     "p_a": 0.478
+    }
+   ],
+   "survivors": [
+    "Man City 2018-19",
+    "Liverpool 2023-24",
+    "Arsenal 2011-12",
+    "Liverpool 2018-19",
+    "Liverpool 2017-18",
+    "Everton 2020-21",
+    "Man City 2019-20",
+    "Arsenal 2018-19",
+    "Tottenham 2022-23",
+    "Tottenham 2020-21",
+    "Chelsea 2017-18",
+    "Chelsea 2019-20",
+    "Man City 2012-13",
+    "Liverpool 2020-21",
+    "Man City 2016-17",
+    "Leicester 2022-23"
+   ]
+  },
+  {
+   "alive_before": 16,
+   "ties": 8,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Liverpool 2017-18",
+     "b": "Leicester 2022-23",
+     "w": "Liverpool 2017-18",
+     "p_a": 0.796
+    },
+    {
+     "a": "Liverpool 2023-24",
+     "b": "Chelsea 2019-20",
+     "w": "Chelsea 2019-20",
+     "p_a": 0.646
+    },
+    {
+     "a": "Man City 2016-17",
+     "b": "Chelsea 2017-18",
+     "w": "Man City 2016-17",
+     "p_a": 0.579
+    },
+    {
+     "a": "Man City 2018-19",
+     "b": "Tottenham 2020-21",
+     "w": "Man City 2018-19",
+     "p_a": 0.792
+    },
+    {
+     "a": "Liverpool 2018-19",
+     "b": "Arsenal 2018-19",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.738
+    },
+    {
+     "a": "Liverpool 2020-21",
+     "b": "Arsenal 2011-12",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.598
+    },
+    {
+     "a": "Man City 2019-20",
+     "b": "Tottenham 2022-23",
+     "w": "Tottenham 2022-23",
+     "p_a": 0.755
+    },
+    {
+     "a": "Man City 2012-13",
+     "b": "Everton 2020-21",
+     "w": "Everton 2020-21",
+     "p_a": 0.708
+    }
+   ],
+   "survivors": [
+    "Liverpool 2017-18",
+    "Chelsea 2019-20",
+    "Man City 2016-17",
+    "Man City 2018-19",
+    "Arsenal 2018-19",
+    "Arsenal 2011-12",
+    "Tottenham 2022-23",
+    "Everton 2020-21"
+   ]
+  },
+  {
+   "alive_before": 8,
+   "ties": 4,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Arsenal 2011-12",
+     "b": "Tottenham 2022-23",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.583
+    },
+    {
+     "a": "Chelsea 2019-20",
+     "b": "Man City 2018-19",
+     "w": "Man City 2018-19",
+     "p_a": 0.215
+    },
+    {
+     "a": "Arsenal 2018-19",
+     "b": "Everton 2020-21",
+     "w": "Arsenal 2018-19",
+     "p_a": 0.627
+    },
+    {
+     "a": "Man City 2016-17",
+     "b": "Liverpool 2017-18",
+     "w": "Man City 2016-17",
+     "p_a": 0.494
+    }
+   ],
+   "survivors": [
+    "Arsenal 2011-12",
+    "Man City 2018-19",
+    "Arsenal 2018-19",
+    "Man City 2016-17"
+   ]
+  },
+  {
+   "alive_before": 4,
+   "ties": 2,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Man City 2018-19",
+     "b": "Arsenal 2011-12",
+     "w": "Arsenal 2011-12",
+     "p_a": 0.767
+    },
+    {
+     "a": "Arsenal 2018-19",
+     "b": "Man City 2016-17",
+     "w": "Man City 2016-17",
+     "p_a": 0.399
+    }
+   ],
+   "survivors": [
+    "Arsenal 2011-12",
+    "Man City 2016-17"
+   ]
+  },
+  {
+   "alive_before": 2,
+   "ties": 1,
+   "byes": 0,
+   "results": [
+    {
+     "a": "Arsenal 2011-12",
+     "b": "Man City 2016-17",
+     "w": "Man City 2016-17",
+     "p_a": 0.408
+    }
+   ],
+   "survivors": [
+    "Man City 2016-17"
+   ]
+  }
+ ],
+ "biggest_upsets": [
+  {
+   "gap": 351.0,
+   "winner": "Norwich 2015-16",
+   "loser": "Man United 2012-13",
+   "alive_before": 256
+  },
+  {
+   "gap": 275.6,
+   "winner": "Nott'm Forest 2023-24",
+   "loser": "Liverpool 2013-14",
+   "alive_before": 128
+  },
+  {
+   "gap": 264.4,
+   "winner": "Crystal Palace 2019-20",
+   "loser": "Man City 2014-15",
+   "alive_before": 128
+  },
+  {
+   "gap": 229.5,
+   "winner": "Nott'm Forest 2023-24",
+   "loser": "Arsenal 2013-14",
+   "alive_before": 256
+  },
+  {
+   "gap": 228.9,
+   "winner": "Bolton Wanderers 2011-12",
+   "loser": "Chelsea 2018-19",
+   "alive_before": 256
+  },
+  {
+   "gap": 227.5,
+   "winner": "Bournemouth 2023-24",
+   "loser": "Chelsea 2013-14",
+   "alive_before": 128
+  },
+  {
+   "gap": 226.7,
+   "winner": "Tottenham 2014-15",
+   "loser": "Man City 2017-18",
+   "alive_before": 256
+  },
+  {
+   "gap": 226.5,
+   "winner": "Leeds 2020-21",
+   "loser": "Liverpool 2019-20",
+   "alive_before": 320
+  },
+  {
+   "gap": 214.7,
+   "winner": "Sunderland AFC 2013-14",
+   "loser": "Chelsea 2012-13",
+   "alive_before": 256
+  },
+  {
+   "gap": 209.3,
+   "winner": "Everton 2022-23",
+   "loser": "Man United 2010-11",
+   "alive_before": 256
+  },
+  {
+   "gap": 207.3,
+   "winner": "Arsenal 2011-12",
+   "loser": "Man City 2018-19",
+   "alive_before": 4
+  },
+  {
+   "gap": 195.9,
+   "winner": "Tottenham 2022-23",
+   "loser": "Man City 2019-20",
+   "alive_before": 16
+  }
+ ]
+}

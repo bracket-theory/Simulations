@@ -1,0 +1,29 @@
+{
+ "k": 20,
+ "home_adv": 60,
+ "new_club": 1450,
+ "start": 1500,
+ "regression": 0.25,
+ "sims": 20000,
+ "seed_montecarlo": 3202026,
+ "seed_featured": 20261218,
+ "seasons": [
+  "2010-11",
+  "2011-12",
+  "2012-13",
+  "2013-14",
+  "2014-15",
+  "2015-16",
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "note": "Elo expectation = probability of advancing; neutral venue; random draw every round"
+}
