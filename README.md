@@ -10,9 +10,13 @@ That's what this repository is for.
 
 Each video gets its own folder with the same shape:
 
-- the simulation code, runnable with the Python standard library alone;
+- the simulation code, with its requirements stated plainly when it has any
+  (video 001 runs on the Python standard library alone; video 002 needs
+  numpy and scipy, because 750,000 full seasons is a different size of job);
 - the exact parameters and random seeds the video used;
 - the ratings it produced, as a CSV you can sort and argue with;
+- the generated facts sheet the script was checked against, where the video
+  has one;
 - a snapshot of the source data, when the licence allows us to include it,
   plus a note on where the data came from and what we turned down.
 
@@ -25,6 +29,10 @@ We'd rather you did that than take our word for it.
   every Premier League team from 2010-11 to 2025-26 in one knockout bracket,
   with our own Elo ratings built from 6,080 results and the tournament run
   20,000 times.
+- [`video-002-750000-premier-league-seasons/`](video-002-750000-premier-league-seasons/) —
+  15 Premier League seasons replayed 50,000 times each from ratings frozen
+  before the first match, so the gap between the replays and reality measures
+  what August didn't know. Leicester win the league eight times in 50,000.
 
 ## How the videos are made
 
@@ -40,4 +48,4 @@ colour and a three-letter code, because that's all a simulation needs.
 The code is MIT licensed, so use it, fork it, or strip it for parts. The
 ratings and other outputs we generate are CC BY 4.0 — credit Bracket Theory
 and they're yours. Source data keeps its own licence, which each folder states
-plainly; the OpenFootball results in video 001 are CC0, public domain.
+plainly; the OpenFootball results in videos 001 and 002 are CC0, public domain.

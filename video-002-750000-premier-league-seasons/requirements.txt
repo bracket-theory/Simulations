@@ -1,0 +1,6 @@
+# Pinned because numpy's Generator is allowed to change its random stream
+# between versions. These are the versions that produced the video, so they
+# reproduce the published counts exactly; newer versions should land very
+# close, but "very close" isn't what the README promises.
+numpy==1.26.4
+scipy==1.11.4

@@ -1,0 +1,48 @@
+{
+ "k": 20,
+ "home_adv": 60,
+ "new_club": 1450,
+ "start": 1500,
+ "regression": 0.25,
+ "sims_per_season": 50000,
+ "chunk": 10000,
+ "seed": 20261218,
+ "burn_in": "2010-11",
+ "seasons": [
+  "2010-11",
+  "2011-12",
+  "2012-13",
+  "2013-14",
+  "2014-15",
+  "2015-16",
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "deductions": {
+  "2023-24": {
+   "Everton": 8,
+   "Nott'm Forest": 4
+  }
+ },
+ "note": "Frozen opening-day Elo; real fixture list; independent Poisson goals; ties on points, goal difference, goals scored",
+ "goals_model": {
+  "form": "lambda_home=exp(ah+b*(elo_home+60-elo_away)/100); lambda_away=exp(aa-b*(...)/100)",
+  "ah": 0.26719,
+  "aa": 0.30535,
+  "b": 0.2102,
+  "fitted_on": "5700 pre-match ratings, 2011-12..2025-26",
+  "actual_home_goals": 1.549,
+  "actual_away_goals": 1.25,
+  "actual_draw_rate": 0.2389,
+  "equal_teams_home_lambda": 1.482,
+  "equal_teams_away_lambda": 1.196
+ }
+}
