@@ -12,7 +12,8 @@ Each video gets its own folder with the same shape:
 
 - the simulation code, with its requirements stated plainly when it has any
   (video 001 runs on the Python standard library alone; video 002 needs
-  numpy and scipy, because 750,000 full seasons is a different size of job);
+  numpy and scipy, because 750,000 full seasons is a different size of job;
+  video 003 needs numpy);
 - the exact parameters and random seeds the video used;
 - the ratings it produced, as a CSV you can sort and argue with;
 - the generated facts sheet the script was checked against, where the video
@@ -33,6 +34,11 @@ We'd rather you did that than take our word for it.
   15 Premier League seasons replayed 50,000 times each from ratings frozen
   before the first match, so the gap between the replays and reality measures
   what August didn't know. Leicester win the league eight times in 50,000.
+- [`video-003-most-competitive-league/`](video-003-most-competitive-league/) —
+  Europe's big five leagues measured over twelve seasons each and 21,588
+  matches, with five tests of what "competitive" means. The Premier League
+  scores 17.5 points and Ligue 1 scores 17; weight matchdays over trophies
+  and France wins the whole thing.
 
 ## How the videos are made
 
@@ -48,4 +54,4 @@ colour and a three-letter code, because that's all a simulation needs.
 The code is MIT licensed, so use it, fork it, or strip it for parts. The
 ratings and other outputs we generate are CC BY 4.0 — credit Bracket Theory
 and they're yours. Source data keeps its own licence, which each folder states
-plainly; the OpenFootball results in videos 001 and 002 are CC0, public domain.
+plainly; the OpenFootball results in videos 001, 002 and 003 are CC0, public domain.
